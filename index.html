@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reetika Joshi</title>
+<meta name="claude:search" content="A personal academic home page for a solar physicist, with research interests, positions, awards, projects and contact details. The top shows a copper-toned H-alpha observation of the solar chromosphere, and the research section shows a multi-instrument observation figure. It reads like a researcher's personal website or academic CV page.">
+<link rel="canonical" href="https://reetikajoshi.github.io/">
+<meta name="description" content="Reetika Joshi, solar physicist at the Rosseland Centre for Solar Physics, University of Oslo: research on solar jets, flares and eruptions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* VOICE everyday-professional: a researcher's personal site, calm and confident
+   IDEA a narrowband H-beta filtergram: copper chromosphere, a jet rising from the limb
+   PICTURE illustrated solar limb with fibrils, a surge/jet and a bright flare ribbon
+   COLOUR deep sunspot umber ground for the hero, H-beta copper, hot white-gold accent; white body
+   TYPE Archivo 800 display + Source Sans 3 text
+   LAYOUT hero: name + contact over a full-bleed limb scene; below, two-column research and timeline bands; stacks under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140904);--ink:light-dark(#1f120b,#f6e9df);--mute:light-dark(#6b5446,#c2a898);--line:light-dark(#ecdcd0,#3a2216);--cu:light-dark(#b8480f,#f08a45);--tint:light-dark(#fbf1ea,#21110a);--deep:#2a1207}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+a{color:var(--cu);text-underline-offset:3px}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(6px);color:#f6e2d3}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav b{font-family:Archivo;font-weight:800;font-size:18px;margin-right:auto;color:#fff}
+nav a{color:#f3cdb2;text-decoration:none;font-size:15px;padding:6px 0}
+nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
+@media(max-width:600px){nav b{width:100%}nav .wrap{gap:2px 16px}}
+</style>
+<nav><div class="wrap"><b>Reetika Joshi</b><a href="#research">Research</a><a href="#career">Career</a><a href="#awards">Awards</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{position:relative;background:var(--deep);color:#fbeee4;overflow:hidden}
+.hero .fig{position:absolute;inset:0 0 0 auto;width:min(62%,900px)}
+.hero .fig img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .fig::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep) 0%,rgba(42,18,7,.55) 35%,rgba(42,18,7,0) 70%)}
+@media(max-width:700px){.hero .fig{width:100%}.hero .fig::after{background:linear-gradient(180deg,rgba(42,18,7,.92) 0%,rgba(42,18,7,.7) 60%,rgba(42,18,7,.2) 100%)}}
+.hero .in{position:relative;max-width:1180px;margin:0 auto;padding:clamp(56px,9vw,130px) max(5vw,16px) clamp(90px,10vw,140px)}
+.hero .in>*{max-width:560px}
+.who{display:flex;align-items:center;gap:clamp(16px,3vw,28px);flex-wrap:wrap}
+.who img{width:clamp(104px,14vw,150px);height:clamp(104px,14vw,150px);border-radius:50%;object-fit:cover;flex:none;border:4px solid #f0a877;box-shadow:0 0 0 8px rgba(240,168,119,.18)}
+.hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;color:#fff}
+.hero .role{font-size:clamp(19px,2.2vw,23px);margin:14px 0 6px;color:#ffd5b3;max-width:34ch}
+.hero .inst{color:#e8bfa3;margin:0 0 26px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:#fff;color:#3a1606;font-weight:600;text-decoration:none}
+.chips a.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #f0a877}
+.chips a:hover,.chips a:focus-visible{outline:2px solid #ffd5b3;outline-offset:2px}
+.cap{position:absolute;right:max(5vw,16px);bottom:14px;font-size:13px;color:#d9a586}
+</style>
+<header class="hero">
+  <div class="fig" aria-hidden="true">
+    <img src="ha.jpg" alt="">
+  </div>
+  <div class="in">
+    <div class="who"><img src="photo.jpg" alt="Portrait of Reetika Joshi" width="150" height="150"><h1>Reetika Joshi</h1></div>
+    <p class="role">Solar physicist studying jets, flares and eruptions in the solar chromosphere</p>
+    <p class="inst">Researcher, Rosseland Centre for Solar Physics · Institute of Theoretical Astrophysics, University of Oslo</p>
+    <div class="chips">
+      <a href="mailto:reetika.joshi@astro.uio.no">reetika.joshi@astro.uio.no</a>
+      <a class="o" href="https://ui.adsabs.harvard.edu/public-libraries/2FDMD-fZTRi44iw4INbLtg">Publications (NASA ADS)</a>
+      <a class="o" href="https://www.mn.uio.no/astro/english/people/aca/reetikaj/">UiO profile</a>
+    </div>
+  </div>
+  <span class="cap">SST/CRISP H&alpha;, active region 13379, 26 July 2023</span>
+</header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:18px}
+.lead{font-size:20px;line-height:1.5}
+.inst-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.inst-list li{background:var(--tint);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.inst-list b{display:block;font-family:Archivo;font-size:17px}
+.inst-list span{color:var(--mute);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.tags span{font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="research"><div class="wrap"><div class="two">
+  <div>
+    <h2>Research: how solar eruptions start and evolve</h2>
+    <p class="lead">My primary research is the multi-wavelength investigation of solar jets and flares, using space-based observatories and, more recently, the ground-based Swedish 1-m Solar Telescope.</p>
+    <p>Our work has used high-resolution observations to examine the role of magnetic flux emergence and arch filament systems in the initiation and evolution of solar jets. With international research teams, I have carried out detailed imaging and spectroscopic analyses of solar jets and flares with IRIS and SST observations.</p>
+    <p>More recently, together with my PhD student, I have expanded this work to the fine-scale structure and dynamics of solar flare ribbons. My current research aims to unravel the origin and evolution of solar eruptions through high-resolution SST observations, compared with advanced numerical simulations and modelling.</p>
+    <div class="tags"><span>Solar physics</span><span>Solar chromosphere</span><span>Coronal jets</span><span>Flare ribbons</span><span>Observations</span></div>
+  </div>
+  <div>
+    <h3 style="font-size:22px;margin-bottom:14px">Instruments I work with</h3>
+    <ul class="inst-list">
+      <li><b>SST</b><span>Swedish 1-m Solar Telescope, ground-based high-resolution imaging spectroscopy</span></li>
+      <li><b>IRIS</b><span>Interface Region Imaging Spectrograph</span></li>
+      <li><b>SDO</b><span>Solar Dynamics Observatory</span></li>
+      <li><b>STEREO</b><span>Solar Terrestrial Relations Observatory</span></li>
+      <li><b>Solar Orbiter</b><span>Guest Investigator, Royal Observatory of Belgium</span></li>
+    </ul>
+  </div>
+</div>
+<style>
+.obs{margin:clamp(32px,4vw,52px) 0 0}
+.obs .scroll{overflow-x:auto;border-radius:14px;border:1px solid var(--line);background:#fff}
+.obs img{display:block;width:100%;min-width:640px;height:auto}
+.obs figcaption{margin-top:10px;color:var(--mute);font-size:15px;max-width:80ch}
+</style>
+<figure class="obs">
+  <div class="scroll"><img src="figure.jpg" alt="Three co-aligned panels of active region 13379: SST/CRISP Fe I 6173 Å magnetogram, SST/CRISP H-alpha, and IRIS slit-jaw 1400 Å Si IV"></div>
+  <figcaption>Active region 13379 on 26 July 2023, 10:23:53 UT, seen at three heights: the photospheric magnetic field (SST/CRISP Fe I 6173 Å, |B<sub>LOS</sub>| &lt; 250 G), the chromosphere (SST/CRISP H&alpha;) and the transition region (IRIS SJI 1400 Å Si IV).</figcaption>
+</figure>
+</div></section>
+
+
+<style>
+.alt{background:var(--tint);border-block:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 34px}
+.tl li::before{content:"";position:absolute;left:0;top:7px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--cu)}
+.tl li.now::before{background:var(--cu);box-shadow:0 0 0 6px color-mix(in srgb,var(--cu) 25%,transparent)}
+.tl .d{font-size:15px;color:var(--cu);font-weight:600;white-space:nowrap}
+.tl b{display:block;font-family:Archivo;font-size:18px;line-height:1.3;margin:2px 0}
+.tl span.p{color:var(--mute);font-size:16px}
+</style>
+<section class="band alt" id="career"><div class="wrap two">
+  <div>
+    <h2>Career</h2>
+    <ul class="tl">
+      <li class="now"><span class="d">March 2026 – present</span><b>Researcher, Rosseland Centre for Solar Physics</b><span class="p">Institute of Theoretical Astrophysics, University of Oslo. Funded by the Research Council of Norway scheme “Recruitment of Talented Researchers to Norway”.</span></li>
+      <li><span class="d">March 2025 – March 2026</span><b>Postdoctoral researcher, NASA Goddard Space Flight Center</b></li>
+      <li><span class="d">February 2022 – March 2025</span><b>Postdoctoral researcher, Rosseland Centre for Solar Physics</b><span class="p">University of Oslo</span></li>
+      <li><span class="d">2015 – 2021</span><b>PhD, Kumaun University, Nainital, India</b><span class="p">Thesis: “Study of Solar Jets and Related Flares”, supervised by Prof. Ramesh Chandra, Department of Physics, DSB Campus</span></li>
+      <li><span class="d">2014</span><b>MSc in Physics, Kumaun University</b></li>
+      <li style="padding-bottom:0"><span class="d">2012</span><b>BSc, Kumaun University</b></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Fellowships and visits</h2>
+    <ul class="tl">
+      <li><span class="d">2016 – 2021</span><b>INSPIRE Research Fellow</b><span class="p">Department of Science and Technology, Government of India, at Kumaun University</span></li>
+      <li><span class="d">January – May 2020</span><b>Raman Charpak Fellow, Observatoire de Paris, Meudon</b><span class="p">With Drs. Guillaume Aulanier and Brigitte Schmieder</span></li>
+      <li style="padding-bottom:0"><span class="d">September – October 2019</span><b>SCOSTEP visiting fellow, University of Science and Technology of China, Hefei</b><span class="p">With Prof. Yuming Wang</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<style>
+.aw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:8px}
+.aw div{border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;background:var(--bg)}
+.aw div.top{background:var(--deep);color:#fbeee4;border-color:var(--deep)}
+.aw div.top span{color:#f0b88f}
+.aw b{display:block;font-family:Archivo;font-size:19px;line-height:1.25;margin-bottom:6px}
+.aw span{color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="awards"><div class="wrap">
+  <h2>Awards and fellowships</h2>
+  <div class="aw">
+    <div class="top"><b>Best PhD Thesis, At-large award 2021</b><span>International Astronomical Union (IAU)</span></div>
+    <div><b>Guest Investigator (PI) award</b><span>Royal Observatory of Belgium, to work with Solar Orbiter observations</span></div>
+    <div><b>IAC early-career visitor fellowship</b><span>Early-career visiting fellowship</span></div>
+    <div><b>Raman Charpak Fellowship</b><span>Indo-French Centre for the Promotion of Advanced Research (IFCPAR/CEFIPRA)</span></div>
+    <div><b>SCOSTEP visiting scholar fellowship</b><span>Scientific Committee on Solar-Terrestrial Physics, International Council for Science (ICSU)</span></div>
+  </div>
+</div></section>
+
+<style>
+.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pj div{padding:20px;border-radius:14px;background:var(--tint);border:1px solid var(--line)}
+.pj small{font-size:14px;font-weight:600;color:var(--cu)}
+.pj b{display:block;font-family:Archivo;font-size:21px;line-height:1.2;margin-top:4px}
+.pub{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:22px;border-radius:14px;border:1.5px solid var(--cu)}
+.pub p{margin:0;max-width:60ch}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;background:var(--cu);color:#fff;font-weight:600;text-decoration:none}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(max-width:760px){.pj{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band alt" id="projects"><div class="wrap">
+  <h2>Projects</h2>
+  <div class="pj">
+    <div><small>Current</small><b>OESE: Origin and Evolution of Solar Eruptions</b></div>
+    <div><small>ISSI team</small><b>Flare ribbon fine-structures</b></div>
+    <div><small>ISSI team</small><b>Unraveling Surges</b></div>
+  </div>
+  <div class="pub">
+    <p><b style="font-family:Archivo;font-size:20px">Publications</b><br>My full, up-to-date publication list is kept as a public library on NASA ADS.</p>
+    <a class="btn" href="https://ui.adsabs.harvard.edu/public-libraries/2FDMD-fZTRi44iw4INbLtg">Open on NASA ADS</a>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#f6e2d3}
+.ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+.ct h3{font-size:15px;color:#f0b88f;font-family:"Source Sans 3";font-weight:600;letter-spacing:0;margin-bottom:6px}
+.ct p{margin:0}
+footer a{color:#fff}
+footer h2{color:#fff}
+.fine{margin-top:34px;padding-top:16px;border-top:1px solid #4a2412;font-size:14px;color:#d1a487}
+@media(max-width:860px){.ct{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band" id="contact"><div class="wrap">
+  <h2>Get in touch</h2>
+  <div class="ct">
+    <div><h3>Email</h3><p><a href="mailto:reetika.joshi@astro.uio.no" style="overflow-wrap:anywhere">reetika.joshi@astro.uio.no</a></p></div>
+    <div><h3>Phone</h3><p><a href="tel:+4796683474" style="white-space:nowrap">+47 966 83 474</a></p></div>
+    <div><h3>Visiting address</h3><p>Rosseland Centre for Solar Physics<br>University of Oslo, room 215</p></div>
+    <div><h3>Postal address</h3><p>Postboks 1029 Blindern<br>0315 Oslo, Norway</p></div>
+  </div>
+  <p class="fine">Rosseland Centre for Solar Physics · Institute of Theoretical Astrophysics · University of Oslo<br><a href="https://reetikajoshi.github.io">reetikajoshi.github.io</a></p>
+</div></footer>
+
+</body>
+</html>
