@@ -16,8 +16,8 @@
    COLOUR deep sunspot umber ground for the hero, H-beta copper, hot white-gold accent; white body
    TYPE Archivo 800 display + Source Sans 3 text
    LAYOUT hero: name + contact over a full-bleed limb scene; below, two-column research and timeline bands; stacks under 600px */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140904);--ink:light-dark(#1f120b,#f6e9df);--mute:light-dark(#6b5446,#c2a898);--line:light-dark(#ecdcd0,#3a2216);--cu:light-dark(#b8480f,#f08a45);--tint:light-dark(#fbf1ea,#21110a);--deep:#2a1207}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#ffffff,#140904);--ink:light-dark(#1f120b,#f6e9df);--mute:light-dark(#6b5446,#c2a898);--line:light-dark(#ecdcd0,#3a2216);--cu:light-dark(#b8480f,#f08a45);--tint:light-dark(#fbf1ea,#21110a);--deep:#a9481a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
@@ -34,7 +34,7 @@ a{color:var(--cu);text-underline-offset:3px}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(6px);color:#f6e2d3}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
 nav b{font-family:Archivo;font-weight:800;font-size:18px;margin-right:auto;color:#fff}
-nav a{color:#f3cdb2;text-decoration:none;font-size:15px;padding:6px 0}
+nav a{color:#ffe6d3;text-decoration:none;font-size:15px;padding:6px 0}
 nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 @media(max-width:600px){nav b{width:100%}nav .wrap{gap:2px 16px}}
 </style>
@@ -44,20 +44,20 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
 .hero{position:relative;background:var(--deep);color:#fbeee4;overflow:hidden}
 .hero .fig{position:absolute;inset:0 0 0 auto;width:min(62%,900px)}
 .hero .fig img{width:100%;height:100%;object-fit:cover;display:block}
-.hero .fig::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep) 0%,rgba(42,18,7,.55) 35%,rgba(42,18,7,0) 70%)}
-@media(max-width:700px){.hero .fig{width:100%}.hero .fig::after{background:linear-gradient(180deg,rgba(42,18,7,.92) 0%,rgba(42,18,7,.7) 60%,rgba(42,18,7,.2) 100%)}}
+.hero .fig::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--deep) 0%,rgba(169,72,26,.5) 35%,rgba(169,72,26,0) 70%)}
+@media(max-width:700px){.hero .fig{width:100%}.hero .fig::after{background:linear-gradient(180deg,rgba(169,72,26,.9) 0%,rgba(169,72,26,.65) 60%,rgba(169,72,26,.15) 100%)}}
 .hero .in{position:relative;max-width:1180px;margin:0 auto;padding:clamp(56px,9vw,130px) max(5vw,16px) clamp(90px,10vw,140px)}
 .hero .in>*{max-width:560px}
 .who{display:flex;align-items:center;gap:clamp(16px,3vw,28px);flex-wrap:wrap}
 .who img{width:clamp(104px,14vw,150px);height:clamp(104px,14vw,150px);border-radius:50%;object-fit:cover;flex:none;border:4px solid #f0a877;box-shadow:0 0 0 8px rgba(240,168,119,.18)}
 .hero h1{font-size:clamp(44px,7vw,84px);font-weight:800;color:#fff}
-.hero .role{font-size:clamp(19px,2.2vw,23px);margin:14px 0 6px;color:#ffd5b3;max-width:34ch}
-.hero .inst{color:#e8bfa3;margin:0 0 26px}
+.hero .role{font-size:clamp(19px,2.2vw,23px);margin:14px 0 6px;color:#fff;max-width:34ch}
+.hero .inst{color:#ffe6d3;margin:0 0 26px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
 .chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;background:#fff;color:#3a1606;font-weight:600;text-decoration:none}
 .chips a.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #f0a877}
 .chips a:hover,.chips a:focus-visible{outline:2px solid #ffd5b3;outline-offset:2px}
-.cap{position:absolute;right:max(5vw,16px);bottom:14px;font-size:13px;color:#d9a586}
+.cap{position:absolute;right:max(5vw,16px);bottom:14px;font-size:13px;color:#ffe6d3}
 </style>
 <header class="hero">
   <div class="fig" aria-hidden="true">
@@ -65,7 +65,7 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
   </div>
   <div class="in">
     <div class="who"><img src="photo.jpg" alt="Portrait of Reetika Joshi" width="150" height="150"><h1>Reetika Joshi</h1></div>
-    <p class="role">Solar physicist studying jets, flares and eruptions from chromosphere to corona</p>
+    <p class="role">Solar physicist studying jets, flares and eruptions in the solar chromosphere</p>
     <p class="inst">Researcher, Rosseland Centre for Solar Physics · Institute of Theoretical Astrophysics, University of Oslo</p>
     <div class="chips">
       <a href="mailto:reetika.joshi@astro.uio.no">reetika.joshi@astro.uio.no</a>
@@ -73,7 +73,7 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline}
       <a class="o" href="https://www.mn.uio.no/astro/english/people/aca/reetikaj/">UiO profile</a>
     </div>
   </div>
-  <span class="cap">SST/CRISP H&alpha;, on 26 July 2023: One of the best coordinated dataset from ground and space</span>
+  <span class="cap">SST/CRISP H&alpha;, active region 13379, 26 July 2023</span>
 </header>
 
 <style>
@@ -115,7 +115,7 @@ h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:18px}
 </style>
 <figure class="obs">
   <div class="scroll"><img src="figure.jpg" alt="Three co-aligned panels of active region 13379: SST/CRISP Fe I 6173 Å magnetogram, SST/CRISP H-alpha, and IRIS slit-jaw 1400 Å Si IV"></div>
-  <figcaption>Active region 13379 on 26 July 2023, 10:23:53 UT, seen at three heights: the photospheric magnetic field (SST/CRISP Fe I 6173 Å, |B<sub>LOS</sub>| &lt; 250 G), the chromosphere (SST/CRISP H&alpha;) and the transition region (IRIS SJI 1400 Å Si IV).</figcaption>
+  <figcaption>Coordinated observations of a filament from SST and IRIS on July 26, 2023</figcaption>
 </figure>
 </div></section>
 
@@ -157,7 +157,7 @@ h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:18px}
 .aw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:8px}
 .aw div{border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;background:var(--bg)}
 .aw div.top{background:var(--deep);color:#fbeee4;border-color:var(--deep)}
-.aw div.top span{color:#f0b88f}
+.aw div.top span{color:#ffe6d3}
 .aw b{display:block;font-family:Archivo;font-size:19px;line-height:1.25;margin-bottom:6px}
 .aw span{color:var(--mute);font-size:15px}
 </style>
@@ -199,11 +199,11 @@ h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:18px}
 <style>
 footer{background:var(--deep);color:#f6e2d3}
 .ct{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
-.ct h3{font-size:15px;color:#f0b88f;font-family:"Source Sans 3";font-weight:600;letter-spacing:0;margin-bottom:6px}
+.ct h3{font-size:15px;color:#ffe6d3;font-family:"Source Sans 3";font-weight:600;letter-spacing:0;margin-bottom:6px}
 .ct p{margin:0}
 footer a{color:#fff}
 footer h2{color:#fff}
-.fine{margin-top:34px;padding-top:16px;border-top:1px solid #4a2412;font-size:14px;color:#d1a487}
+.fine{margin-top:34px;padding-top:16px;border-top:1px solid rgba(255,255,255,.35);font-size:14px;color:#ffe6d3}
 @media(max-width:860px){.ct{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.ct{grid-template-columns:minmax(0,1fr)}}
 </style>
